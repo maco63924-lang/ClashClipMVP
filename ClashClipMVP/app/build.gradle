@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.example.clashclipmvp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.clashclipmvp"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "0.1"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    kotlinOptions {
+        jvmTarget = '11'
+    }
+    buildFeatures {
+        compose true
+    }
+    composeOptions {
+        kotlinCompilerExtensionVersion '1.5.3'
+    }
+}
+
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.10"
+    implementation 'androidx.core:core-ktx:1.10.1'
+    implementation 'androidx.activity:activity-compose:1.8.0'
+    implementation 'androidx.compose.ui:ui:1.5.3'
+    implementation 'androidx.compose.material:material:1.5.3'
+    implementation 'androidx.compose.ui:ui-tooling-preview:1.5.3'
+
+    // ExoPlayer
+    implementation 'com.google.android.exoplayer:exoplayer:2.18.6'
+
+    // FFmpegKit (used like mobile-ffmpeg)
+    implementation 'com.arthenica:ffmpeg-kit-full:5.1.LTS'
+
+    // Lifecycle
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.6.1'
+}
